@@ -1,0 +1,163 @@
+html {
+    font-family: sans-serif;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+#navbar {
+    border-right: 3px solid rgb(155, 162, 162); 
+    margin: -10px;
+    position: fixed;
+    width: 20%;
+    height: 100%;
+}
+
+#main-doc {
+    margin-left: 20%;
+    width: 80%;
+    padding-left: 40px;
+}
+
+body {
+    display: inline-block;
+}
+
+#navbar ul {
+    display: flex;  
+    justify-content: space-evenly;  
+    flex-wrap: wrap;  
+    align-items: center;  
+    padding-left: 0px;
+    margin-block: 0;  
+}
+
+#navbar li {
+    list-style: none;
+    position: relative;
+    width: calc(100% + 10px);
+    padding: 15px 20px;
+    border-top: 1px solid rgb(155, 162, 162);
+}
+
+header {
+    font-weight: 500;
+    font-size: 2rem;
+    padding: 0;
+    border: 0;
+    margin: 20px 0;
+}
+
+#navbar header {
+    padding: 0 15px;
+    text-align: center;
+}
+
+#navbar a:link, #navbar a:visited, #navbar a:hover, #navbar a:active  {
+    text-decoration: none;
+}
+
+a, p, main ul, legend {
+    color: rgb(77, 74, 83);
+    margin-bottom: 20px;
+}
+
+p, legend {
+    margin-left: 20px;
+}
+
+main ul {
+    margin-left: 50px;
+}
+
+.code {
+    margin-left: 40px;
+    background-color: rgb(247, 247, 247);
+    border-radius: 5px;
+    padding: 1em;
+}
+
+@media (min-width: 319px) and (max-width: 798px){
+    #navbar {
+        border-right: 3px solid rgb(155, 162, 162); 
+        margin: -10px;
+        position: fixed;
+        width: 40%;
+        height: 100%;
+    }
+
+    #navbar header {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    #main-doc {
+        margin-left: 40%;
+        width: 60%;
+        padding-left: 10px;
+    }
+
+    p, legend {
+        margin-left: 5px;
+    }
+    
+    main ul {
+        margin-left: 0px;
+    }
+    
+    .code {
+        margin-left: 5px;
+    }
+
+    header {
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 0;
+        border: 0;
+        margin: 20px 0;
+    }
+}
+
+@media (min-width: 799px) and (max-width: 1113px){
+    #navbar {
+        border-right: 3px solid rgb(155, 162, 162); 
+        margin: -10px;
+        position: fixed;
+        width: 25%;
+        height: 100%;
+    }
+
+    #navbar header {
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    #main-doc {
+        margin-left: 25%;
+        width: 75%;
+        padding-left: 20px;
+    }
+
+    p, legend {
+        margin-left: 20px;
+    }
+    
+    main ul {
+        margin-left: 15px;
+    }
+    
+    .code {
+        margin-left: 20px;
+    }
+
+    header {
+        font-weight: 500;
+        font-size: 1.5rem;
+        padding: 0;
+        border: 0;
+        margin: 20px 0;
+    }
+}

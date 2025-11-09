@@ -1,0 +1,86 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  main {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    background-color: rgb(238, 238, 238);
+    border-radius: 5px;
+    margin: 0;
+  }
+  
+  .frame {
+    background-color: white;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    border: 0;
+  }
+  
+  img {
+    object-fit: cover;
+    width: 1024px;  
+    max-width: 100%;  
+    height: auto;
+  }
+  
+  #image-caption, .name, .year, .info {
+    color: rgb(51, 51, 51);
+  }
+  
+  h1.name {
+    font-weight: 700;
+    font-size: 40px;
+    margin-top: 0;
+    padding-top: 50px;
+    letter-spacing: 0.5px;
+  }
+  
+  #image-caption {
+    margin: 0;
+    padding-top: 20px;
+  } 
+  
+  .year {
+    font-weight: 800;
+  }
+  
+  .activity {
+    list-style-position: inside;
+  }
+  
+  #tribute-info {
+    border: 0;
+    padding: 0 30vw;
+  }
+  
+  .info {
+    text-align: left;
+    margin: 0;
+    padding-bottom: 20px;
+  }
+  
+  .tribute {
+    padding-top: 50px;
+    padding-bottom: 35px;
+    margin: 0;
+  }
+  
+  ul {
+    margin: 0;
+    text-align: left;
+  }
+  
+  .qt {
+    text-align: left;
+    padding-top: 40px;
+    padding-left: 40px;
+    margin-bottom: -30px;
+  }

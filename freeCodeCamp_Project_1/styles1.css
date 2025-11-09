@@ -1,0 +1,46 @@
+form {
+    background-color: rgba(98, 93, 175, 75%);
+  }
+  
+label {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+body {
+    margin: 0;
+    font-family: 'Poppins';
+    font-size: 22px;
+  }
+
+h1, p {
+    /* margin: 1em auto;   */
+    text-align: center;
+  }
+
+form {
+    width: 50vw;
+    max-width: 50vw;
+    margin: 0 auto;
+    border-radius: 3px;
+  }
+
+.smaller{
+    font-size: smaller;
+  }
+
+.cl1, select, textarea {
+    width: 100%;
+    min-height: 2em;
+    margin: 10px 0 0 0;
+  }
+
+.lc {
+    margin-top: 30px;
+  }
+
+label {
+    margin: 0 10%;
+}
+
+
